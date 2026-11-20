@@ -43,4 +43,13 @@ Because of redistribution licenses, the following compatible client-side mods ar
 The following client-side mods are not bundled in the `.mrpack`.
 * **[Voxy](https://modrinth.com/mod/voxy)** - Light-weight LoD mod. *Causes rendering issues with [Better Clouds](https://modrinth.com/mod/better-clouds) rendering through generated LoDs.*
 * **[Distant Horizons](https://modrinth.com/mod/distanthorizons)** - LoD mod with in-built chunk generation. *Causes rendering issues with [Better Clouds](https://modrinth.com/mod/better-clouds) not rendering if Shaders are on.*
-* * Resolve: Use Shader's in-built clouds rather than **Better Clouds**.
+   * Resolve: Use Shader's in-built clouds rather than **Better Clouds**.
+
+---
+
+## 🐛 Before Reporting an Issue
+
+If you run into a crash or visual bug, check these three things before opening an issue on the **[Issue Tracker]()**:
+1. Confirm your allocated RAM is between **`4 GB and 6 GB`**
+2. If you added extra mods or resource packs, test whether the issue still happens on an unmodified instance.
+3. Attach your `latest.log` or crash report from your instance's `logs/` or `crash-reports/` folder when submitting your report.
