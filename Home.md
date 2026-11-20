@@ -49,7 +49,7 @@ The following client-side mods are not bundled in the `.mrpack`.
 
 ## 🐛 Before Reporting an Issue
 
-If you run into a crash or visual bug, check these three things before opening an issue on the **[Issue Tracker]()**:
+If you run into a crash or visual bug, check these three things before opening an issue on the **[Issue Tracker](https://github.com/CaptinBanana/Visually-Cinematic/issues)**:
 1. Confirm your allocated RAM is between **`4 GB and 6 GB`**
 2. If you added extra mods or resource packs, test whether the issue still happens on an unmodified instance.
 3. Attach your `latest.log` or crash report from your instance's `logs/` or `crash-reports/` folder when submitting your report.
