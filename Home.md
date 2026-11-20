@@ -11,7 +11,7 @@ This wiki covers installation, recommended settings, keybind references, server 
 * **[[Installation & Performance]]** - Ram allocation, shader toggles, and FPS tuning tips.
 * **[[Server Setup]]** - How to host a multiplayer server with custom terrain and survival mods.
 * **[[Keybinds & Controls]]** - Default mod shortcuts and how to customise them safely.
-* **[Optional Add-On Mods]]** - Compatible client-side mods that are not bundled in the pack.
+* **[[Optional Add-On Mods]]** - Compatible client-side mods that are not bundled in the pack.
 * **[[FAQ & Troubleshooting]]** - Fixes for common launch, shader, and resource pack issues.
 
 ---
