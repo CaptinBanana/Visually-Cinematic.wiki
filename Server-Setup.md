@@ -17,10 +17,10 @@ Because **Visually Cinematic** includes custom world generation (**Tectonic**, *
 ## 📥 Installing the Server
 
 ### Option 1 : Automated Install via `.mrpack` (Recommended)
-Many Minecraft server hosts support importing Modrinth `.mrpack` files directly, or you can use a tool like **[mrpack-install](https://github.com/nothub/mrpack-install)** on a self-hosted machine :
+Many Minecraft server hosts support importing Modrinth `.mrpack` files directly, or you can use a tool like **[mrpack-to-zip](https://mrpacktozip.com/)** on a self-hosted machine :
 
 1. Download the latest **Visually Cinematic** `.mrpack` from the Modrinth project page.
-2. Upload or import the `.mrpack` through your host's modpack installer (or run `mrpack-install` in your server directory).
+2. Upload or import the `.mrpack` through your host's modpack installer.
 3. Client-only mods (shaders, UI, camera, and audio mods) are skipped automatically.
 4. Accept the EULA in `eula.txt` (`eula=true`) and start the server.
 
