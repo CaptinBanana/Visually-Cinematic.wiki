@@ -2,7 +2,7 @@
 
 This wiki covers installation, recommended settings, keybind references, server setup, and troubleshooting for **Visually Cinematic** (Fabric `26.3`).
 
-* **Modrinth Project :** [Visually Cinematic on Modrinth](YOUR_MODRINTH_URL_HERE)
+* **Modrinth Project :** [Visually Cinematic on Modrinth](https://modrinth.com/modpack/visuallycinematic)
 * **Report a Bug or Crash :** [GitHub Issue Tracker](https://github.com/CaptinBanana/Visually-Cinematic/issues)
 
 ---
