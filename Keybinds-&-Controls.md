@@ -13,7 +13,7 @@
 | Zoom Camera | [Cinematic Zoom](https://modrinth.com/mod/cinematic-zoom-fabric) | `C` |
 | Take Screenshots | [Renice Shot](https://modrinth.com/mod/renice-shot) | `F9` |
 | Toggle Freecam | [Freecam](https://modrinth.com/mod/freecam) | `` ` `` *(Grave Accent)* |
-| Open Punchy! Menu | [Punchy!](https://modrinth.com/mod/punchy-fpa) | `F8` |
+| Open Punchy! Menu | [Punchy!](https://modrinth.com/mod/punchy-fpa) | `F10` |
 | Open Punchy! Studio | [Punchy! Studio](https://modrinth.com/mod/punchystudio) | `F6` |
 | Toggle Orbit Camera | [Punchy! Moves](https://modrinth.com/mod/punchymoves) | `O` |
 | Toggle Camera Mode | [Punchy! Moves](https://modrinth.com/mod/punchymoves) | `V` |
