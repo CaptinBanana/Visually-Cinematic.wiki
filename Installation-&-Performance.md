@@ -34,7 +34,7 @@ This guide covers installing **Visually Cinematic** (Fabric `26.3`), allocating 
 **Complementary Shaders – Reimagined** is bundled by default with a customised balanced preset. If you want higher frame rates on a laptop or mid-range GPU, adjust these settings in order of impact :
 
 1. **Lower the Shader Profile :**
-   * Open **Options → Video Settings → Shader Packs → Shader Pack Settings → Profile**.
+   * Open **Options → Video Settings → Shader Packs (Iris) → Shader Pack Settings → Profile**.
    * Step down from **High** or **Medium** to **Low** or **Potato** — this keeps atmospheric lighting, water reflections, and colour grading while dramatically reducing GPU load.
 2. **Reduce Shadow Distance :**
    * Inside **Shader Pack Settings → Performance**, lower **Shadow Distance** to `6–8 chunks` (or set **Real-Time Shadows** to **Low**).
@@ -42,6 +42,9 @@ This guide covers installing **Visually Cinematic** (Fabric `26.3`), allocating 
    * Because **Terralith** and **Tectonic** generate tall mountains and deep valleys, keep **Simulation Distance** at `8–10 chunks` even if you raise **Render Distance** to `12–16 chunks`.
 4. **Toggle Shaders Instantly :**
    * Press `K` at any time in-game to toggle shaders off during heavy building or exploring, and press `K` again to turn them back on.
+5. **Tweak BetterGrassify :**
+   * Open **Options → Video Settings → General (BetterGrassify) → Better Grass Mode**.
+   * Step down from **Fancy** to **Fast** or **Off**.
 
 ---
 
